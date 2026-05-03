@@ -1,0 +1,21 @@
+# Pipeline configuration for Financial Research Agent
+# Override defaults as needed
+
+browser:
+  headless: true
+  timeout: 30000
+  request_delay: 1.5
+  max_posts: 50
+  user_agent_rotation: true
+  cookie_persist: true
+
+analysis:
+  risk_threshold_high: 0.7
+  risk_threshold_medium: 0.4
+  sentiment_divergence_threshold: 0.3
+  pdf_max_pages: 200
+
+report:
+  output_dir: "./output"
+  format: "markdown"  # "markdown" | "docx" | "both"
+  template_dir: "./report/templates"
